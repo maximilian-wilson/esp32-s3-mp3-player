@@ -3,6 +3,8 @@
 
 This is a slim portable music player with a custom PCB made in Kicad. It features a round touchscreen and a
 spinning vinyl GUI, inspired by 2000s players like the iPod Classic.
+<img width="2128" height="1208" alt="mp3 player" src="https://github.com/user-attachments/assets/39e3fa59-96a8-4238-9c44-d81813df22e2" />
+
 
 **Status:** PCB routed and passing design rule checks. Not yet manufactured.
 
