@@ -1,4 +1,4 @@
-# esp32-s3-mp3-player
+# ESP32-S3 MP3 Player
 
 
 This is a slim portable music player with a custom PCB made in Kicad. It features a round touchscreen and a
